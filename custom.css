@@ -1,0 +1,91 @@
+/* Fichier custom.css */
+
+/* --- Styles pour le formulaire de réservation (repris du modèle précédent) --- */
+
+/* Carte principale du formulaire (imite le style de l'image) */
+.custom-card {
+    border-radius: 1rem; /* Bords très arrondis */
+    box-shadow: 0 0.5rem 1rem rgba(0, 0, 0, 0.1); /* Ombre douce */
+    border: none;
+    background-color: white;
+}
+
+/* Style des labels pour mieux intégrer les icônes */
+.custom-label {
+    font-weight: 500;
+    font-size: 0.95rem;
+    display: block;
+    margin-bottom: 0.5rem;
+}
+
+/* Bouton de recherche */
+.search-button {
+    font-size: 1.1rem;
+    font-weight: 600;
+    padding: 0.75rem 1rem;
+    border-radius: 0.5rem;
+}
+
+/* Couleurs personnalisées pour les icônes (Font Awesome) */
+.text-primary {
+    color: #0d6efd !important;
+}
+.text-success {
+    color: #198754 !important;
+}
+.text-danger {
+    color: #dc3545 !important;
+}
+.text-purple {
+    color: #6f42c1 !important;
+}
+
+/* Réduire le padding des inputs pour un look plus compact, si nécessaire */
+.form-control {
+    padding: 0.75rem 0.9rem;
+    border-radius: 0.5rem;
+}
+
+/* --- Styles spécifiques pour la Navbar --- */
+
+/* Les liens actifs sont plus foncés et sans soulignement par défaut */
+.navbar-nav .nav-link.active {
+    color: #000 !important; /* Couleur de texte noir */
+    font-weight: 500;
+}
+/* Espace avant Connexion */
+.navbar-nav .nav-link.ms-3 {
+    margin-left: 1rem !important; 
+}
+/* Fichier custom.css */
+
+/* --- Styles pour le formulaire (inclus pour contexte) --- */
+
+.custom-card {
+    border-radius: 1rem;
+    box-shadow: 0 0.5rem 1rem rgba(0, 0, 0, 0.1);
+    border: none;
+    background-color: white;
+}
+
+/* Style des labels pour mieux intégrer les icônes */
+.custom-label {
+    font-weight: 500;
+    font-size: 0.95rem;
+    display: block;
+    margin-bottom: 0.5rem;
+}
+
+/* Couleurs personnalisées pour les icônes (Font Awesome) */
+.text-primary {
+    color: #0d6efd !important; /* Bleu de départ */
+}
+.text-success {
+    color: #198754 !important; /* Vert pour destination */
+}
+.text-danger {
+    color: #dc3545 !important; /* Rouge pour places */
+}
+.text-purple {
+    color: #6f42c1 !important; /* Violet pour la date */
+}
